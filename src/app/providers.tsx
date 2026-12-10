@@ -26,6 +26,8 @@ export function Providers({ children }: ProvidersProps) {
       })
   );
   const pathname = usePathname();
+  if (pathname === '/' || pathname === '/demo') return children;
+
   const hideSidebar =
     [
       "/login",
